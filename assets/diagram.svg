@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="280" viewBox="0 0 480 280">
+  <title>Application, agent, knowledge and tools in the sample architecture</title>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="#d7cdef"/></pattern>
+  </defs>
+  <path fill="#f1eefe" d="M0 0h480v280H0z"/><path fill="url(#dots)" d="M0 0h480v280H0z"/>
+  <g fill="none" stroke="#795cc7" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M240 74v30m-7-7 7 7 7-7m-7 60v22H135v23m105-23h105v23m-217-7 7 7 7-7m196 0 7 7 7-7"/>
+    <rect x="154" y="23" width="172" height="51" rx="9" fill="#fff" stroke="#977cda" stroke-width="2.5"/>
+    <rect x="143" y="106" width="194" height="51" rx="9" fill="#7254c3"/>
+    <rect x="46" y="205" width="178" height="51" rx="9" fill="#fff" stroke="#4778cf" stroke-width="2.5"/>
+    <rect x="266" y="205" width="158" height="51" rx="9" fill="#fff" stroke="#4778cf" stroke-width="2.5"/>
+    <path d="M174 39h22v19h-22zM174 45h22" stroke-width="2.7"/>
+    <path d="m180 130 13-10 13 10-13 10zM180 137l13 10 13-10" stroke="white" stroke-width="2.7"/>
+    <g stroke="#3568c4" stroke-width="2.5">
+      <ellipse cx="74" cy="222" rx="11" ry="4"/><path d="M63 222v17c0 5 22 5 22 0v-17m0 8c0 5-22 5-22 0M311 222l-8 9 8 8m15-17 8 9-8 8m-5-19-5 22"/>
+    </g>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="20" font-weight="600">
+    <text x="207" y="55" fill="#58458d">Application</text>
+    <text x="222" y="139" fill="#fff" font-size="23">Agent</text>
+    <text x="96" y="238" fill="#2f559d">Knowledge</text>
+    <text x="345" y="238" fill="#2f559d">Tools</text>
+  </g>
+  <g fill="#fff" stroke="#795cc7" stroke-width="2"><path d="M139 102h9v9h-9zM332 102h9v9h-9zM139 152h9v9h-9zM332 152h9v9h-9z"/></g>
+  <path d="M322 143l32 14-13 4 7 15-9 4-7-15-10 10z" stroke="white" stroke-width="3" fill="#302754"/>
+</svg>
